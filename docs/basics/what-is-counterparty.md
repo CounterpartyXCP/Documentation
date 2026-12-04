@@ -6,7 +6,7 @@ title: What is Counterparty?
 
 The Counterparty Protocol is an extension to the Bitcoin protocol which implements a number of features that Bitcoin itself does not offer.
 
-These include features like Token Issuance, a fully decentralized and Trustless Asset Exchange, Liquidity Pools, Fairminters, Destructions, Crypto Gaming, Broadcasting Feeds, Sweeps, Atomic Swaps, Dispensers, Curated Art Projects, On-Chain Publishing and much more...
+These include features like Token Issuance, a fully decentralized and trustless asset exchange, Liquidity Pools, Fairminters, Destructions, Crypto Gaming, Broadcasting Feeds, Sweeps, Atomic Swaps, Dispensers, Curated Art Projects, On-Chain Publishing, and much more...
 
 Below is the homepage for the [Spells of Genesis](https://spellsofgenesis.com/) blockchain trading card game by [EverdreamSoft](https://everdreamsoft.com/). The Counterparty protocol is the backbone for the cryptographic infrastructure of the Spells of Genesis cards, currency and even the artistic culture included.
 
@@ -18,7 +18,7 @@ Counterparty works by ‘writing in the margins’ of Bitcoin transactions. All 
 
 To a regular Bitcoin client, these transactions look like normal Bitcoin transactions, with one party sending another party a very small amount of Bitcoin. A Counterparty node (which runs the Bitcoin client along with [Counterparty Core](https://github.com/CounterpartyXCP/counterparty-core)) will recognize and interpret the data in these Bitcoin transactions based on specific rules. From this, a node constructs its own ledger of Counterparty transactions and Counterparty network state.
 
-This means that Counterparty transactions contain some amount of extra information attached through Bitcoin centric functions like OP_RETURN, Multi-Sig, and even Taproot.
+This means that Counterparty transactions contain some amount of extra information attached through Bitcoin-centric functions like OP_RETURN, Multi-Sig, and even Taproot.
 
 Adam Krellenstein, co-founder of Counterparty, wrote about this functionality and labelled Counterparty as a 'metaprotocol' in the [Counterparty Whitepaper](https://krellenstein.com/adam/get/counterparty-whitepaper_2024-04-25.pdf) titled "Counterparty: An Extension to Bitcoin by State-Machine Replication".
 
