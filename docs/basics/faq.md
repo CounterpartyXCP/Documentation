@@ -6,7 +6,7 @@ title: General FAQ
 
 Yes. As long as you correctly use the [Counterparty Tooling](https://www.counterparty.io/#explorers), [Counterparty Supported Wallets](https://www.counterparty.io/#wallets) and [Protocol Infrastructure](https://github.com/CounterpartyXCP) that supports the latest version of Counterparty, there’s no risk.
 
-As a general rule, as is with most Bitcoin and cryptocurrency spaces, do NOT share your Counterparty wallet passphrase or any Counterparty address private keys with anyone.
+As a general rule, as with most Bitcoin and cryptocurrency spaces, do NOT share your Counterparty wallet passphrase or any Counterparty address private keys with anyone.
 
 If you choose to engage in community telegrams or places like X (Twitter) take serious note, nobody that is legitimate will try to direct message you. Be careful!
 
@@ -26,7 +26,7 @@ Good luck.
 
 Yes.
 
-You can either make a regular Bitcoin paper wallet, store them there and later sweep the funds into a Counterparty wallet, or create a cold Counterparty paper wallet and store that way.
+You can either make a regular Bitcoin paper wallet, store them there and later sweep the funds into a Counterparty wallet, or create a cold Counterparty paper wallet and store them that way.
 
 For hardware wallet storage, some [Counterparty Wallets](https://www.counterparty.io/#wallets) support hardware devices like Trezor and Ledger. Below is a screenshot from the [XCP Wallet](https://chromewebstore.google.com/detail/xcp-wallet/nicpjdbehgcjbjfjkobcidnfmfpijohg) showing the option of using Trezor Connect.
 
@@ -60,7 +60,7 @@ As every Counterparty full node is also a Bitcoin full node, this is easily done
 
 Counterparty is built on Bitcoin. That has always been the case and we do not see it changing, ever.
 
-That being said, there are ways to interoperate Counterparty assets to platforms like Ethereum and even Solana. A main and well used example of this would be [Emblem Vault](https://emblem.vision/), which allows Counterparty users to vault Counterparty assets to sell on places like Ethereum Marketplaces like OpenSea.
+That being said, there are ways to interoperate Counterparty assets to platforms like Ethereum and even Solana. A primary and well-used example of this would be [Emblem Vault](https://emblem.vision/), which allows Counterparty users to vault Counterparty assets to sell on Ethereum marketplaces such as OpenSea.
 
 Below is an example of the [Emblem Vault Curated Rare Pepe Collection](https://opensea.io/collection/rare-pepe-curated) as seen on Opensea.io. Users are able to freely transact Counterparty tokens using Emblem Vault on Ethereum. Once vaulted assets are acquired, users are able to 'unlock' the vaults and send their Counterparty assets to any supported Counterparty Wallet.
 

@@ -4,7 +4,7 @@ title: What is Enhanced Asset Information?
 
 # What is Enhanced Asset Information?
 
-Enhanced Asset Info is a powerful feature of the Counterparty protocol that allows asset issuers to attach rich, structured metadata to your tokens that goes far beyond the standard 256-character description field.
+Enhanced Asset Info is a powerful feature of the Counterparty protocol that allows asset issuers to attach rich, structured metadata to their tokens that goes far beyond the standard 256-character description field.
 
 By setting an asset’s description with a correct prefix or even a specially formatted URL (pointing to a JSON file or other supported formats), wallets, explorers, and other tools can automatically display images, extended descriptions, websites, social links, media embeds, and more. This Enhanced Asset Information turns plain tokens into visually rich, expressive assets by integrating [Counterparty Improvement Proposal 25](https://github.com/CounterpartyXCP/CIPs/blob/master/cip-archive/cip-0025.md).
 
@@ -14,7 +14,7 @@ Below is custom content added to the [PEPECREATURE](https://tokenscan.io/asset/P
 
 Because of Enhanced Asset Information, PEPECREATURE is also a Bitcoin STAMP, includes video, images, hidden content, limited edition digital music albums, history, videos, augmented reality content, even includes a subasset 'PEPECREATURE.THEAUDIOBOOK' (a full audiobook within a subasset token) and more...
 
-Some of these features mentioned requires ownership of the PEPECREATURE token or ownership of the physical novel... while simply reading the book does not require purchase at all.
+Some of these features mentioned require ownership of the PEPECREATURE token or ownership of the physical novel, while simply reading the book does not require purchase at all.
 
 ![PEPECREATURE Enhanced Asset Information](/img/basics/274a0183-d682-45f4-852c-2a0d3e4f198e.png)
 
@@ -39,7 +39,7 @@ The community-driven [CIP-25](https://github.com/CounterpartyXCP/CIPs/blob/maste
 - Categories, tags, social links
 - Files, owner information, and more
 
-Popular hosting solutions include Arweave (via [pepetools.site](https://jsonmaker.pepetools.site/) or ArDrive), GitHub, IPFS, raw BASE-64, Ordinals inscriptions (via [inscribe.dev](https://inscribe.dev/)) or even something else you might like to experiment with.
+Popular hosting solutions include Arweave (via [pepetools.site](https://jsonmaker.pepetools.site/) or ArDrive), GitHub, IPFS, raw Base64, Ordinals inscriptions (via [inscribe.dev](https://inscribe.dev/)) or even something else you might like to experiment with.
 
 Enhanced Asset Information enables endless possibilities such as blockchain game token data, full album releases, NFT-style experiences, interactive media, movies and documentaries, research data and complex creative projects all tied to a single Counterparty token (or even multiple Counterparty tokens).
 

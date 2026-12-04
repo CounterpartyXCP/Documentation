@@ -4,7 +4,7 @@ title: What is a Counterparty Dispenser?
 
 # What is a Counterparty Dispenser?
 
-A Counterparty Dispenser is similar to how a vending machine works. The machine sets a price for a given item, and upon payment, dispenses the item. Using the Counterparty protocol a Dispenser is a feature that allows for any token (named, subasset, numeric) to be bought with Bitcoin directly by sending the correct amount of a Bitcoin to a specific address.
+A Counterparty Dispenser is similar to how a vending machine works. The machine sets a price for a given item, and upon payment, dispenses the item. Using the Counterparty protocol, a Dispenser is a feature that allows any token (named, subasset, or numeric) to be bought with Bitcoin directly by sending the correct amount of Bitcoin to a specific address.
 
 For a buyer, it is as simple as the example below: Send the right amount of Bitcoin from a Counterparty compatible wallet and automatically receive the asset when payment is confirmed.
 
@@ -14,7 +14,7 @@ A dispenser works for a single specific asset. You can sell one or many of that 
 
 ![Recent dispensers on tokenscan.io](/img/basics/2b4c2a8e-a3cb-4282-aa0d-16514a9c9352.png)
 
-It is even possible to create multiple Dispensers on one address so a specific Bitcoin price can dispense many different Dispensers, and thus sell many Counterparty assets with the buyer paying in just one Bitcoin transaction. Though for the seller, each dispenser opening on that address costs a Bitcoin transaction fee.
+It is even possible to create multiple Dispensers on one address so that a specific Bitcoin price can trigger many different Dispensers, and thus sell many Counterparty assets with the buyer paying in just one Bitcoin transaction. Though for the seller, each dispenser opening on that address costs a Bitcoin transaction fee.
 
 All data for currently open and closed Dispensers in the past can be seen using a [Counterparty Block Explorer](https://www.counterparty.io/#explorers).
 
@@ -41,7 +41,7 @@ Keep in mind no central company, custodian, or intermediary holds your funds or 
 
 During the time the Dispenser is 'open', the seller's assets are in escrow and cannot be moved. Any BTC sent to that address (with a Counterparty wallet) above that BTC price set will automatically dispense the asset.
 
-This is important to know as a seller, as to not accidentally dispense your asset. It is common for sellers to generate a new address specifically for a Dispenser and to not create them on a Counterparty address that is used often or holds their main token balances. Once there are no more tokens in a Dispenser, it is automatically closed.
+This is important to know as a seller so as not to accidentally dispense your asset. It is common for sellers to generate a new address specifically for a Dispenser and to not create them on a Counterparty address that is used often or holds their main token balances. Once there are no more tokens in a Dispenser, it is automatically closed.
 
 ## How Do I Buy From a Dispenser?
 
@@ -62,7 +62,7 @@ As a buyer, the process is as follows:
 
 ![Buy from a dispenser on xcpdex.com](/img/basics/745c962e-c7c0-46ae-a731-a541047d5194.png)
 
-As a buyer it is also important to be extremely diligent, take your time and verify all the details. One of the most common details to miss is the possibility that the Asset you wish to buy (such as XCP) is divisible into smaller decimals than a single token. Keep in mind to check for Give Amounts of the dispenser to be 1.00000000 and not 0.00000001, as XCP is a divisible asset and can be broken (and sold) in very small amounts.
+As a buyer it is also important to be extremely diligent, take your time and verify all the details. One of the most common details to miss is the possibility that the Asset you wish to buy (such as XCP) is divisible into smaller decimals than a single token. Keep in mind to check that the Give Amount of the dispenser is 1.00000000 and not 0.00000001, as XCP is a divisible asset and can be sold in very small amounts.
 
 ## How Do You Close a Dispenser?
 
