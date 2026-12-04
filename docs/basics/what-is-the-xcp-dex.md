@@ -8,7 +8,7 @@ The Counterparty Decentralized Exchange (commonly called the XCP DEx) is a fully
 
 The Counterparty DEx is one of the oldest and most secure decentralized exchanges in crypto. It brings true peer-to-peer, trustless trading to the Bitcoin blockchain using a classic order-book model. With Bitcoin data as the backbone, the XCP DEx offers unmatched security, transparency, and decentralization for trading Bitcoin-native assets.
 
-No central company, custodian, or intermediary holds your funds or controls the market. The entire process is deterministic and enforced by the protocol running on every Counterparty node.  The protocol acts as escrow with no platform fees for trading (only standard Bitcoin transaction fees). This makes the XCP DEx censorship resistant, permissionless, it allows for anyone with a supported wallet to participate, and is entirely transparent because all orders and trades are permanently recorded on Bitcoin.
+No central company, custodian, or intermediary holds your funds or controls the market. The entire process is deterministic and enforced by the protocol running on every Counterparty node. The protocol acts as escrow with no platform fees for trading (only standard Bitcoin transaction fees). This makes the XCP DEx censorship-resistant and permissionless. It allows anyone with a supported wallet to participate and is entirely transparent because all orders and trades are permanently recorded on Bitcoin.
 
 Example below is a short list of recent XCP DEx postings from [xcp.io](https://xcp.io/orders) at the time of writing.
 
@@ -18,7 +18,7 @@ Example below is a short list of recent XCP DEx postings from [xcp.io](https://x
 
 You do not need to use any specific Counterparty wallet, just a [Counterparty Compatible Wallet](https://www.counterparty.io/#wallets).
 
-The underlying XCP DEx is the same for each Counterparty wallet provider and each Counterparty block explorer as they use the same Bitcoin and Counterparty data. Keep in mind that trading for Counterparty-issued assets and XCP directly to Bitcoin (BTC) it is better to use Atomic Swaps, Counterparty Dispensers or a Centralized Exchange of your choice.
+The underlying XCP DEx is the same for each Counterparty wallet provider and each Counterparty block explorer as they use the same Bitcoin and Counterparty data. Keep in mind that for trading Counterparty-issued assets and XCP directly to Bitcoin (BTC), it is better to use Atomic Swaps, Counterparty Dispensers, or a centralized exchange of your choice.
 
 All Counterparty Wallets and Counterparty Block Explorers use the same data, below is an in-wallet example of a XCP DEx pair for PEPECASH/XCP from the [Freewallet](https://freewallet.io/) Counterparty Wallet.
 
@@ -36,7 +36,7 @@ To create a precise limit order (ex: “I want to sell 1,000 PEPECASH for 50 XCP
 - How much of that asset you are selling
 - The asset you want to receive (buying)
 - How much of it you want to receive (this sets your price)
-- How long the order should stay open (expiration times choices are: indefinite or any choice less than 65535 bitcoin blocks)
+- How long the order should stay open (expiration time choices are: indefinite or any duration less than 65,535 Bitcoin blocks)
 
 As soon as you broadcast the order, the Counterparty protocol immediately locks the assets you’re offering. They are held in escrow by the protocol itself. You cannot spend the tokens until the order is matched, canceled, or expires. This eliminates counterparty risk.
 
