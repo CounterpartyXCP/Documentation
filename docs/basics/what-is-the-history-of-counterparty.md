@@ -20,7 +20,7 @@ Development began in late 2013. The founders, Adam Krellenstein, Robby Dermody, 
 
 ![Counterparty founders and early development](/img/basics/4f0fd09d-4812-4913-972f-a9a5fa98fee4.png)
 
-On January 2, 2014, Counterparty was [announced on the Bitcoin Talk forums](https://bitcointalk.org/index.php?topic=395761.0). That forum and that specific thread is not a side note regarding historical purposes, it is where the protocol was introduced, where early assets were debated, and where later historic cultural projects such as Rare Pepe and Spells of Genesis took shape.
+On January 2, 2014, Counterparty was [announced on the Bitcoin Talk forums](https://bitcointalk.org/index.php?topic=395761.0). That forum and that specific thread is not a side note; it is where the protocol was introduced, where early assets were debated, and where later historic cultural projects such as Rare Pepe and Spells of Genesis took shape.
 
 For a quick overview on the first five years of Counterparty history, check out this found-footage documentary called "[The First 5 Years](https://youtu.be/LBafs-g-hB8)".
 
@@ -31,7 +31,7 @@ For a quick overview on the first five years of Counterparty history, check out 
 XCP, the native token, was not pre-mined and was not sold in an ICO. It was distributed in a decentralized way by having users burn their Bitcoin for XCP.
 
 - Between January 2 and February 3, 2014 (5,000 Bitcoin blocks), anyone could send BTC to a provably unspendable address: 1CounterpartyXXXXXXXXXXXXXXXUWLpVr
-- Each burned bitcoin (1 BTC) created between 1,500 and 1,000 XCP, with the better rate going to earlier burns. About 2,130 BTC were destroyed. That created 2,648,755 XCP.
+- Each burned bitcoin (1 BTC) created between 1,000 and 1,500 XCP, with the better rate going to earlier burns. About 2,130 BTC were destroyed. That created 2,648,755 XCP.
 - The design was deliberate: no founder treasury, no escrow agent, full transparency.
 - XCP is still the anti-spam and utility token for named-asset issuance and several protocol actions. When those fees are paid, XCP is destroyed.
 
@@ -43,9 +43,9 @@ The protocol was used immediately.
 - The on-chain decentralized exchange (DEx) let people trade asset-to-asset with protocol escrow.
 - Dividends, broadcasts, bets, and experimental games followed the same year.
 - Projects such as LTBCOIN (Let’s Talk Bitcoin), TATIANACOIN (Tatiana Moroz), SJCX (Storj), and later BITCRYSTALS (Spells of Genesis) showed that tokens could fund media, music, storage, token-controlled access, advertising slots and even fully built out mobile games.
-- On June 12, 2014, OLGA was issued as a locked 1-of-1 that would include on-chain artwork. Researchers often point to it as one of the first true non-fungible tokens on Bitcoin. Years before “NFT” was a common word and even years before users cared to publish image data 'on-chain'.
+- On June 12, 2014, OLGA was issued as a locked 1-of-1 that would include on-chain artwork. Researchers often point to it as one of the first true non-fungible tokens on Bitcoin. This was years before “NFT” was a common word and even years before users regularly published image data on-chain.
 - By 2015-2016, collectible and game assets were a real culture, not a demo. Spells of Genesis, Sarutobi, Force of Will emphasized this success.
-- By late 2016, Rare Pepe, included submitted and curated as cards on Bitcoin, with specialized tools such as Joe Looney’s Rare Pepe Wallet.
+- By late 2016, Rare Pepe included submitted and curated cards on Bitcoin, with specialized tools such as Joe Looney’s Rare Pepe Wallet.
 
 Many of these early projects did not come from a marketing team. It grew out of the same Bitcointalk / early-Bitcoin meme culture that Counterparty itself grew out of. That is why Counterparty’s history is both protocol history and art history.
 

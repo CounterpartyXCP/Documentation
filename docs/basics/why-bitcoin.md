@@ -6,7 +6,7 @@ title: Why do I need small amounts of Bitcoin to use Counterparty?
 
 Counterparty builds directly on top of the Bitcoin network. Every Counterparty transaction is a Bitcoin transaction as well.
 
-This means that Counterparty transactions are the same as Bitcoin transactions, with some amount of extra information attached through Bitcoin centric functions like OP_RETURN, Multi-Sig, and even Taproot.
+This means that Counterparty transactions are the same as Bitcoin transactions, with some amount of extra information attached through Bitcoin-centric functions like OP_RETURN, Multi-Sig, and even Taproot.
 
 Adam Krellenstein, co-founder of Counterparty, wrote about this functionality and labelled Counterparty as a 'metaprotocol' in the [Counterparty Whitepaper](https://krellenstein.com/adam/get/counterparty-whitepaper_2024-04-25.pdf) titled "Counterparty: An Extension to Bitcoin by State-Machine Replication".
 

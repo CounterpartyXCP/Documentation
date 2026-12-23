@@ -49,11 +49,11 @@ In a very broad sense, Atomic Swaps and PSBT's use a 'stamped' chunk of loose ch
 
 That is why it is important to understand a few helpful things for Atomic Swaps:
 
-- Always use a Counterparty Atomic Swap aware wallet (or one that does understand attachments), spending that UTXO on a different wallet could irreversibly move the assets with it.
+- Always use a Counterparty Atomic Swap-aware wallet (or one that understands attachments). Spending that UTXO on a different wallet could irreversibly move the assets with it.
 - Users who don’t understand UTXOs (and use their Counterparty address often for other uses) could easily select the wrong output when consolidating or sending Bitcoin and lose the attached assets. Keep Bitcoin only balances on other dedicated wallets, it is best to use a specific wallet and specific address for Atomic Swaps.
 - Other minor risks include manual PSBT construction errors and leaving assets attached longer than needed and forgetting.
 
-To stay safe, always use Counterparty-aware wallets, detach assets promptly after trading, learn how to read and understand your UTXO's and practice careful coin control. Below is an example of the 'Attach to UTXO' function in the [XCP Wallet](https://chromewebstore.google.com/detail/xcp-wallet/nicpjdbehgcjbjfjkobcidnfmfpijohg).
+To stay safe, always use Counterparty-aware wallets, detach assets promptly after trading, learn how to read and understand your UTXOs, and practice careful coin control. Below is an example of the 'Attach to UTXO' function in the [XCP Wallet](https://chromewebstore.google.com/detail/xcp-wallet/nicpjdbehgcjbjfjkobcidnfmfpijohg).
 
 ![Attach to UTXO in XCP Wallet](/img/basics/8174b08b-de29-4921-a4f8-125eaadfeaa3.png)
 

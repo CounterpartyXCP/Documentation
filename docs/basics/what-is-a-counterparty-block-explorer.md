@@ -12,7 +12,7 @@ Below is a screenshot of the [xcp.io](https://xcp.io/) Counterparty Block Explor
 
 ## How do I read a Counterparty Block Explorer?
 
-The same way you look up addresses or transaction ID's on a BTC block explorer, those same addresses and transaction ID's will now show Counterparty info as well. Counterparty transaction information is all public just like the Bitcoin blockchain is.
+The same way you look up addresses or transaction IDs on a BTC block explorer, those same addresses and transaction IDs will now show Counterparty info as well. Counterparty transaction information is all public just like the Bitcoin blockchain is.
 
 Below is a Counterparty transaction, but seen on a Bitcoin Block Explorer. This [specific transaction](https://mempool.space/tx/b55ea71e57f9c34c0f5894a2bf833fe7f1f59da006eb3d2b27b12e3ae687015b) was for the 'locking' action for the first Counterparty asset: TEST.
 

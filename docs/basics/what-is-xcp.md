@@ -14,7 +14,7 @@ Because Bitcoin is not “aware” of the Counterparty protocol, BTC cannot be u
 
 The total supply of XCP was created in a process called 'proof-of-burn' that was active between January 2nd and February 3rd of 2014 (5,000 Bitcoin blocks). Above is a historic article titled 'Why Proof-of-Burn' [published on the Counterparty website](https://web.archive.org/web/20160315012214/http://counterparty.io/why-proof-of-burn/) in March of 2014.
 
-During this period, anyone was able to destroy bitcoins by sending them an unspendable Bitcoin address (`1CounterpartyXXXXXXXXXXXXXXXUWLpVr`), and this destruction triggered the creation of a corresponding quantity of XCP automatically.
+During this period, anyone was able to destroy bitcoins by sending them to an unspendable Bitcoin address (`1CounterpartyXXXXXXXXXXXXXXXUWLpVr`), and this destruction triggered the creation of a corresponding quantity of XCP automatically.
 
 Burning each 1 BTC triggered the creation of between 1,000 and 1,500 XCP, with more being rewarded the earlier the burn took place (the ratio decreasing linearly), with each address being limited to 1 BTC burned in total.
 
@@ -32,7 +32,7 @@ Below is the [original BitcoinTalk Post announcing Counterparty](https://bitcoin
 
 ### What Counterparty Transactions Require the Use of XCP?
 
-Since BTC is used in all Counterparty transactions, but cannot be used as an anti-spam mechanism for Counterparty functionality, XCP as a token is used instead as a barrier to add some friction to worthwhile Counterparty features (like the unique one-of-a-kind issuing of Named Tokens).
+Since BTC is used in all Counterparty transactions but cannot serve as an anti-spam mechanism for Counterparty functionality, the XCP token is used instead to add friction to higher-value features (such as issuing unique Named Tokens).
 
 When this XCP is used for the protocol fees below, the XCP fee is destroyed, thus reducing the circulating supply:
 - Create (Issue) a Named Token: 0.5 XCP Static Fee
@@ -77,7 +77,6 @@ You can acquire XCP a few ways using on-chain Counterparty functionality:
 Since the inception of XCP in 2014, XCP has traded on quite a few centralized exchanges such as Poloniex, Bittrex, TuxExchange and others. While many of these exchanges have since been disbanded, a few centralized exchanges still offer XCP trading such as:
 
 - [Zaif](https://zaif.jp/?lang=en) (Japan Only)
-- [DexTrade](https://dex-trade.com/)
 
 Once you have created a [Counterparty Wallet](https://www.counterparty.io/#wallets) address, you can simply send XCP to your Counterparty Wallet Address just like you would BTC.
 

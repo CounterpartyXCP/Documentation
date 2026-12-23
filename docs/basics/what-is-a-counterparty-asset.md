@@ -4,7 +4,7 @@ title: What is a Counterparty Asset?
 
 # What is a Counterparty Asset?
 
-Counterparty Assets (also known as Tokens, Coins, Cards or even NFT’s) are user-created tokens that are stored on the Bitcoin blockchain using Counterparty technology.
+Counterparty Assets (also known as Tokens, Coins, Cards, or even NFTs) are user-created tokens that are stored on the Bitcoin blockchain using Counterparty technology.
 
 All Counterparty addresses are also regular Bitcoin addresses. You can store BTC, XCP, and user created assets on any Legacy, Segwit or Taproot Bitcoin address (provided you use a compatible Counterparty Wallet).
 
@@ -34,9 +34,9 @@ Below is an example of how the [XCP Wallet](https://chromewebstore.google.com/de
 
 Named Assets on Counterparty are one-of-a-kind assets set in stone.
 
-It is most similar to how purchasing a domain name is. There is only one domain name with those exact letters, and in Counterparty there is only one possible Named asset with those exact letters. For example the token "PARTY" is considered to be 'Named' or also called 'Alphabetical'.
+It is most similar to purchasing a domain name. There is only one domain name with those exact letters, and in Counterparty there is only one possible Named asset with those exact letters. For example the token "PARTY" is considered to be 'Named' or also called 'Alphabetical'.
 
-This is quite different for example for blockchains like Ethereum or Solana where an infinite number of contract addresses can take a specific 'name' or 'domain' to represent it. On Counterparty, the name for the Named Asset is the asset itself.
+This is quite different from, for example, blockchains like Ethereum or Solana, where an infinite number of contract addresses can take a specific 'name' or 'domain' to represent it. On Counterparty, the name for the Named Asset is the asset itself.
 
 Keep in mind there are a few specifications for Named Assets:
 
@@ -60,7 +60,7 @@ Numeric (or more precisely alphanumeric) tokens (for example A121497130903586200
 
 In the early days of Counterparty these assets were used to test functionality before issuing a named asset.
 
-Since then projects like Kevin McCoy's 'Silicon Flats' ([A1028163271339900500](https://tokenscan.io/asset/A1028163271339900500)) , Weex's '[12 Digital Asset Backed Artworks](https://bitcointalk.org/index.php?topic=954740)' and even the STAMPS projects have used numeric assets in completely new ways than they were 'originally intended for'.
+Since then projects like Kevin McCoy's 'Silicon Flats' ([A1028163271339900500](https://tokenscan.io/asset/A1028163271339900500)), Weex's '[12 Digital Asset Backed Artworks](https://bitcointalk.org/index.php?topic=954740)', and even the STAMPS projects have used numeric assets in completely new ways than they were originally intended.
 
 Numeric Assets are also used now in the newly released Counterparty Liquidity Pools. In this usage, Numeric Assets are used to represent ownership of LP tokens within a particular trading pair.
 
