@@ -140,4 +140,4 @@ If the information you provided is reachable and valid (within a 5 second respon
 
 Your JSON data must respect and validate against [this](https://github.com/CounterpartyXCP/counterblock/blob/master/counterblock/schemas/feed.schema.json) JSON schema. If the validation fails on any level, counterblockd will not accept the data.
 
-To check your data against this schema, go [here](http://json-schema-validator.herokuapp.com/). Paste the schema from the link above into the '''Schema''' field, and place your example output into the '''Data''' field. Then click the '''Validate''' button.
+To check your data against this schema, open [JSON Schema Validator](https://www.jsonschemavalidator.net/), paste the schema from the link above into the **Schema** pane, and paste your JSON into the **Input JSON** pane.

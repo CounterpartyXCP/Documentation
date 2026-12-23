@@ -55,9 +55,7 @@ Your JSON data must respect and validate against [this][] JSON schema.
 If the validation fails on any level, counterblockd will not accept the
 data.
 
-To check your data against this schema, go [here][]. Paste the schema
-from the link above into the **Schema** field, and place your example
-output into the **Data** field. Then click the **Validate** button
+To check your data against this schema, open [JSON Schema Validator][here], paste the schema from the link above into the **Schema** pane, and paste your JSON into the **Input JSON** pane.
 
   [this]: https://raw.githubusercontent.com/CounterpartyXCP/counterblock/master/counterblock/schemas/asset.schema.json
-  [here]: http://json-schema-validator.herokuapp.com/
+  [here]: https://www.jsonschemavalidator.net/

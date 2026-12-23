@@ -2,23 +2,21 @@
 title: Manual Installation
 ---
 
-Counterparty Core can be installed on most platforms but, for now, manual installation is being tested and is only officially supported on Ubuntu 22.04 and MacOS.
+Counterparty Core can be installed on most platforms, and manual installation is tested on Ubuntu 22.04 / 24.04 and macOS.
 
 Dependencies:
 
 - Bitcoin Core
-- AddrIndexRS
-- Python >= 3.10
-- Rust
-- Maturin
-- LevelDB
+- Python >= 3.10 (in a virtual environment)
+- Rust and Maturin
+- C/C++ toolchain & Clang (`build-essential`, `clang`, `libclang-dev` on Ubuntu; Xcode Command Line Tools on macOS) for building `counterparty-rs` (RocksDB)
 
 ## Install dependencies
 
 ### Install Bitcoin Core
 
 Download the latest [Bitcoin Core](https://github.com/bitcoin/bitcoin/releases) and create
-a `bitcoin.conf` file (by default located in `~.bitcoin/`) with the following options:
+a `bitcoin.conf` file (by default located in `~/.bitcoin/`) with the following options:
 
 ```
 server=1
@@ -35,6 +33,11 @@ zmqpubrawtx=tcp://0.0.0.0:19332
 zmqpubhashtx=tcp://0.0.0.0:19332
 zmqpubsequence=tcp://0.0.0.0:19332
 zmqpubrawblock=tcp://0.0.0.0:19333
+[signet]
+zmqpubrawtx=tcp://0.0.0.0:39332
+zmqpubhashtx=tcp://0.0.0.0:39332
+zmqpubsequence=tcp://0.0.0.0:39332
+zmqpubrawblock=tcp://0.0.0.0:39333
 [testnet4]
 zmqpubrawtx=tcp://0.0.0.0:49332
 zmqpubhashtx=tcp://0.0.0.0:49332
@@ -66,69 +69,68 @@ source "$HOME/.cargo/env"
 See https://www.rust-lang.org/tools/install for more information.
 
 
-### Install Python >= 3.10 and Maturin
+### Install Python >= 3.10, build tools, and Maturin
 
-On Ubuntu 22.04 and similar:
+On Ubuntu 22.04 / 24.04 and similar:
 
 ```bash
-apt-get install -y python3 python3-dev python3-pip
-pip3 install maturin
+sudo apt update
+sudo apt install -y build-essential clang libclang-dev pkg-config libssl-dev libffi-dev python3 python3-dev python3-pip python3-venv git curl
+mkdir -p ~/.venvs
+python3 -m venv ~/.venvs/counterparty-core
+source ~/.venvs/counterparty-core/bin/activate
+python -m pip install --upgrade pip maturin
 ```
 
-On MacOS:
+On macOS:
 
 ```bash
+xcode-select --install
 brew install python
-pip3 install maturin
+mkdir -p ~/.venvs
+python3 -m venv ~/.venvs/counterparty-core
+source ~/.venvs/counterparty-core/bin/activate
+python -m pip install --upgrade pip maturin
 ```
 
-See https://brew.sh/ to install Homewrew.
-
-
-### Install LevelDB
-
-On Ubuntu 22.04 and similar:
-
-```bash
-apt-get install -y libleveldb-dev
-```
-
-On MacOS:
-
-```bash
-brew install leveldb
-```
+See https://brew.sh/ to install Homebrew.
 
 ## Install Counterparty Core
 
-Download the latest version `counterparty-core`:
+Download the latest version of `counterparty-core`:
 
 ```bash
 git clone https://github.com/CounterpartyXCP/counterparty-core.git
 ```
 
-Install the `counterparty-rs` library:
+With the virtual environment activated, install the `counterparty-rs` library:
 
 ```bash
 cd counterparty-core/counterparty-rs
-pip3 install .
+python -m pip install .
 ```
 
 Install the `counterparty-core` library:
 
 ```bash
-cd counterparty-core/counterparty-core
-pip3 install .
+cd ../counterparty-core
+python -m pip install .
 ```
 
-On most platforms you need to update your $PATH variable so that `counterparty-server` is accessible. For example:
+Keep the virtual environment activated when running `counterparty-server`:
 
+```bash
+source ~/.venvs/counterparty-core/bin/activate
 ```
-export PATH=$PATH:/home/username/.local/bin/
+
+If you install outside a virtual environment, you may need to add `~/.local/bin` to your `$PATH` so that `counterparty-server` is accessible:
+
+```bash
+export PATH="$PATH:$HOME/.local/bin"
 ```
 Look at the `counterparty-core` installation logs to find out the path of the binaries on your system.
 
-*Note for MacOS users*
+*Note for macOS users*
 
 Use this command if you get an error while installing one of the packages:
 
