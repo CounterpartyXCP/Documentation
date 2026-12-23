@@ -35,19 +35,16 @@ Use `docker compose logs` to view output from services. For example:
 
 ```bash
 docker compose --profile mainnet logs --tail=10 -f bitcoind
-docker compose --profile mainnet logs --tail=10 -f addrindexrs
 docker compose --profile mainnet logs --tail=10 -f counterparty-core
 ```
 
-You can use the `testnet` profile to run a `testnet` node:
+You can run other networks using the Compose profiles defined in `docker-compose.yml` (`testnet4`, `signet`, `testnet3`, or `regtest`). For example:
 
-```
-docker compose --profile testnet up -d
+```bash
+docker compose --profile testnet4 up -d
 ```
 
-NOTES:
-- By default, this Docker Compose script makes use of the `bootstrap` functionality.
-- When working with a low-memory system, you can tell AddrIndexRs to use JSON-RPC to communicate with Bitcoin Core using the environment variable `ADDRINDEXRS_JSONRPC_IMPORT`: `ADDRINDEXRS_JSONRPC_IMPORT=true docker compose up -d`
+NOTE: By default, `docker-compose.yml` passes `--catch-up=bootstrap` so `counterparty-core` downloads a verified Counterparty snapshot from `https://bootstrap.counterparty.io` instead of reparsing from block `278,270`.
 
 ## Upgrade Counterparty Core
 

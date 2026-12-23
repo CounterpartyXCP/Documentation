@@ -15,32 +15,44 @@ By default, the **configuration files** are named `server.conf` and `client.conf
 * Linux: `~/.config/counterparty/`
 * Windows: `%APPDATA%\Counterparty\`
 
-Client and server log files are named `counterparty.client.[testnet.]log` and `counterparty.server.[testnet.]log` and are located in the following directories:
+Client and server log files are named `counterparty.client.[signet.|testnet4.|testnet.]log` and `counterparty.server.[signet.|testnet4.|testnet.]log` and are located in the following directories:
 
 * Linux: `~/.cache/counterparty/log/`
 * Windows: `%APPDATA%\Local\Counterparty\counterparty\Logs`
 
-Counterparty API activity is logged to `server.[testnet.]api.log` and `client.[testnet.]api.log`.
+Counterparty API activity is logged to `server.[signet.|testnet4.|testnet.]api.log` and `client.[signet.|testnet4.|testnet.]api.log`.
 
-Counterparty database files are by default named `counterparty.[testnet.]db` and are located in the following directories:
+Counterparty database files are by default named `counterparty.[signet.|testnet4.|testnet.]db` and are located in the following directories:
 
 * Linux: `~/.local/share/counterparty`
 * Windows: `%APPDATA%\Roaming\Counterparty\counterparty`
 
-All configurable parameters in the configuration file can also be passed as arguments to the `counterpart-server` command. Use `counterparty-server --help` to see the list of these options.
+All configurable parameters in the configuration file can also be passed as arguments to the `counterparty-server` command. Use `counterparty-server --help` to see the list of these options.
 
 ## Counterparty CLI
 
-* NOTE: The `counterparty-client` CLI is currently non-functional and unsupported.
+The Rust `xcp` (`counterparty-client`) CLI lives in [`counterparty-core/counterparty-client`](https://github.com/CounterpartyXCP/counterparty-core/tree/master/counterparty-client) and provides an encrypted local wallet plus full v2 API access:
 
+```bash
+git clone https://github.com/CounterpartyXCP/counterparty-core.git
+cd counterparty-core/counterparty-client
+cargo install --path .
+xcp --version
+```
+
+By default `xcp` connects to `https://api.counterparty.io:4000` (pass `--signet`, `--testnet4`, `--regtest`, or `--api-url` to target another node).
 
 ## Quickly Catch Up with the Network
 
-You will not be able to run `counterparty-server` until `addrindexrs` has caught up (and its RPC server is running), which in turn requires `bitcoind` have caught up as well. The command to start the Counterparty server process is simply `counterparty-server start`. However, simply running this command requires a long time to catch up with the network, and Counterparty must have parsed all published blocks before being operational.
+`counterparty-server` connects directly to `bitcoind` (with `txindex=1` and ZMQ enabled) — `addrindexrs` is no longer required. Once `bitcoind` is synced, running `counterparty-server start` parses Counterparty history from scratch unless you bootstrap.
 
-There is a way to speed up the process of catching up with the network:
+To speed up initial sync, use `--catch-up=bootstrap` (or run `counterparty-server bootstrap`) to download a signed snapshot from `https://bootstrap.counterparty.io` verified against the release SHA-256 digests in `counterparty-core`:
 
-`counterparty-server bootstrap` downloads a recent snapshot of a Counterparty database from a centralized server maintained by the Counterparty Core development team. Because this method does not involve verifying the history of Counterparty transactions yourself, **the `bootstrap` command should not be used for mission-critical, commercial or public-facing nodes.**
+```bash
+counterparty-server start --catch-up=bootstrap
+```
+
+Or separately before starting:
 
 ```bash
 counterparty-server bootstrap
@@ -48,7 +60,7 @@ counterparty-server bootstrap
 
 ## Start the Server
 
-Once the Counterparty server has caught up with the network, you may start the server simply with `counterparty start`:
+Once the Counterparty server has caught up with the network, start it with:
 
 ```bash
 counterparty-server start
